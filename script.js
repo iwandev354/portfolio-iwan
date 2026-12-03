@@ -1,5 +1,8 @@
 (function(){
-   var btn=document.getElementById('theme');
+  var root=document.documentElement;
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')root.setAttribute('data-theme',t);}catch(e){}
+  var btn=document.getElementById('theme');
   function current(){return root.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}
   function sync(){btn.textContent=current()==='dark'?'☀️':'🌙';}
   sync();
