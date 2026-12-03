@@ -67,7 +67,12 @@ h2{display:inline-block;font-family:var(--head);font-weight:400;font-size:clamp(
 .contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
 .contact a,.contact .soon{display:block;background:var(--paper);color:var(--on);border:3px solid var(--bd);box-shadow:6px 6px 0 var(--bd);padding:1.1rem 1.25rem;text-decoration:none;font-weight:700;overflow-wrap:anywhere;transition:box-shadow .2s}
 .contact .soon{border-style:dashed;box-shadow:none;background:transparent;color:var(--ink)}
-.contact small{display:block;font-weight:500;font-size:.85rem;opacity:.75}
+.contact a,.contact .soon{display:flex;align-items:center;gap:1rem}
+.ico{flex:none;width:52px;height:52px;display:grid;place-items:center;color:var(--on);border:3px solid var(--bd);box-shadow:3px 3px 0 var(--bd)}
+.ico svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ico svg.f{fill:currentColor;stroke:none}
+.b-mail{background:var(--c1)}.b-wa{background:var(--c3)}.b-gh{background:var(--paper)}.b-in{background:var(--c4)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .lift{box-shadow:11px 11px 0 var(--bd)!important}
 footer{padding:2rem 0 2.5rem;font-size:.9rem;font-weight:700;border-top:3px solid var(--bd)}
 html.lenis,html.lenis body{height:auto}
